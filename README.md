@@ -1,2 +1,20 @@
-# AI-Career-Path-Recommendation-System
-The AI Career Path Recommendation System is a project I built to help students and fresh graduates who are confused about choosing the right career direction. The system takes basic inputs like skills, interests, and educational background, analyzes them, and suggests career paths that best match the user profile. 
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/drive/1BkU5UL_Ku560hV1UyRJ3QuGZQ2XFix6x
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
